@@ -1,4 +1,4 @@
-This describes a proposed structure of information.
+This describes a proposed structure of information. The titles of the sections represent an idea of what the section should be about, does not necessarily represent a named title on the webpage.
 
 # Do
 This section should generally hold information for people who know what they are looking for, e.g. local dancers wanting to know what to do on the weekend, visitors from out of town looking for events, people looking for a wedding DJ, newbies looking for a class/teacher, ...
